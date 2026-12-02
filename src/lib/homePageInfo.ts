@@ -2,8 +2,8 @@ import { basicInfoItem, whatIcandoItem } from "@/types/honePageInfo"
 
 export const HOMEPAGE_BASIC_INFOR : basicInfoItem = {
     fullname: 'Nguyễn Thị Hồng Ngọc',
-    position: 'Multimedia Technology',
-    desciption: 'Sinh viên năm cuối ngành Công nghệ đa phương tiện, Khoa Công nghệ thông tin – Trường Đại học Mở Hà Nội. Có kinh nghiệm tham gia sáng tạo nội dung video, thiết kế ấn phẩm truyền thông và các hoạt động kỹ thuật tại câu lạc bộ. Đã tiếp cận các công cụ thiết kế, chỉnh sửa đa phương tiện và lập trình thông qua học tập, công việc và dự án. Mong muốn tìm kiếm cơ hội phù hợp để vận dụng kiến thức đã học, phát triển kỹ năng chuyên môn và tích lũy kinh nghiệm thực tế. Có tinh thần trách nhiệm, chủ động học hỏi và\u00A0phối\u00A0hợp\u00A0làm\u00A0việc\u00A0nhóm.',
+    position: 'Web, Android & Aspiring AI Engineer',
+    desciption: 'Sinh viên năm cuối ngành Công nghệ Đa phương tiện, Khoa Công nghệ thông tin – Trường Đại học Mở Hà Nội. Có nền tảng lập trình Web (Next.js, TypeScript), phát triển ứng dụng Android (Java, Kotlin, Jetpack Compose, SQLite) cùng tư duy thiết kế UI/UX và quản lý chất lượng hệ thống (QA/QC). Định hướng phát triển chuyên sâu vào kỹ thuật phần mềm và ứng dụng AI thực chiến.',
     linkToResume: 'https://drive.google.com/drive/folders/1epDxuMO4_IfGCmHI48eK2JrPXjeeRoBh?usp=sharing',
     resumePreviewUrl: 'https://drive.google.com/file/d/1NZaY3VLVdtJXhsr9zVJucHlrz5uR6ma6/preview'
 }
@@ -11,40 +11,40 @@ export const HOMEPAGE_BASIC_INFOR : basicInfoItem = {
 export const LINK_IMAGE = [];
 
 export const PLACEHOLDER_IMAGES = [
-    { id: 1, title: 'Ảnh 1', dimension: '800 × 800 px', ratio: '1:1' },
-    { id: 2, title: 'Ảnh 2', dimension: '800 × 800 px', ratio: '1:1' },
-    { id: 3, title: 'Ảnh 3', dimension: '800 × 800 px', ratio: '1:1' },
+    { id: 1, title: 'Web & System Architecture', dimension: 'Next.js · React · TypeScript', ratio: 'HonuHome' },
+    { id: 2, title: 'Android & SQLite Engineering', dimension: 'Java · Kotlin · Jetpack Compose', ratio: 'SpaceShooter & ContactManager' },
+    { id: 3, title: 'UI/UX, QA & AI Readiness', dimension: 'Figma · ERD · QA/QC · HOU IT', ratio: 'Aspiring AI Engineer' },
 ];
 
 export const WHATICANDO_INFO : whatIcandoItem = [
     {
-        linkToImage: '',
-        title: '[Ghi chú: Tiêu đề chuyên môn 1 - Ví dụ: FRONTEND / WEB DEVELOPMENT]',
+        linkToImage: '/deploy_image.png',
+        title: 'WEB DEVELOPMENT & SYSTEM ARCHITECTURE',
         icons: [],
         contain: [
-            '[Ghi chú: Nêu các ngôn ngữ & framework cốt lõi bạn thành thạo (ví dụ: React, Next.js, TypeScript, Tailwind CSS...)]',
-            '[Ghi chú: Mô tả khả năng xây dựng giao diện: Responsive mọi thiết bị, tối ưu trải nghiệm người dùng UI/UX, animation mượt mà...]',
-            '[Ghi chú: Nêu kinh nghiệm tích hợp API, tối ưu hiệu năng trang web (Core Web Vitals) hoặc các dự án đã thực hiện...]'
+            'Xây dựng ứng dụng web hiện đại với Next.js (App Router), React, TypeScript và Tailwind CSS.',
+            'Phân tích nghiệp vụ, thiết kế luồng vận hành, mô hình thực thể liên kết (ERD) và kiểm thử dữ liệu với Zod.',
+            'Thực chiến quy trình quản lý mã nguồn bằng Git/GitHub, phối hợp nhóm và triển khai tự động qua GitHub Actions.'
         ]
     },
     {
-        linkToImage: '',
-        title: '[Ghi chú: Tiêu đề chuyên môn 2 - Ví dụ: BACKEND & API SERVICES]',
+        linkToImage: '/ml_image.png',
+        title: 'ANDROID MOBILE & DATABASE SYSTEMS',
         icons: [],
         contain: [
-            '[Ghi chú: Nêu các công nghệ backend & database bạn sử dụng (ví dụ: Node.js, Express, Python/FastAPI, MongoDB, PostgreSQL...)]',
-            '[Ghi chú: Mô tả khả năng thiết kế RESTful API, xác thực bảo mật (Auth/JWT), xử lý logic và tính toàn vẹn dữ liệu...]',
-            '[Ghi chú: Nêu kinh nghiệm tối ưu cơ sở dữ liệu, caching dữ liệu, xử lý concurrency hoặc khả năng mở rộng hệ thống...]'
+            'Phát triển ứng dụng Android gốc bằng Java và Kotlin (bao gồm giao diện hiện đại với Jetpack Compose).',
+            'Thiết kế và thao tác cơ sở dữ liệu cục bộ SQLite (SQLiteOpenHelper, CRUD, Cursor) kết hợp đa luồng ExecutorService.',
+            'Xử lý các thành phần Android chuyên sâu: Custom Canvas View, Bound Service, BroadcastReceiver và Notification.'
         ]
     },
     {
-        linkToImage: '',
-        title: '[Ghi chú: Tiêu đề chuyên môn 3 - Ví dụ: DEVOPS, SYSTEM & TOOLING]',
+        linkToImage: '/computer_graphic_image.png',
+        title: 'UI/UX DESIGN, QA & MULTIMEDIA PRODUCTION',
         icons: [],
         contain: [
-            '[Ghi chú: Nêu các công cụ triển khai và hạ tầng bạn nắm vững (ví dụ: Docker, Git/GitHub, CI/CD pipelines, Cloud AWS/Vercel...)]',
-            '[Ghi chú: Mô tả quy trình làm việc chuẩn mực: Viết mã nguồn sạch (Clean Code), kiểm thử (Unit/Integration Test), Agile/Scrum...]',
-            '[Ghi chú: Nêu điểm mạnh về tư duy giải quyết vấn đề, khả năng tự học công nghệ mới và phối hợp nhóm hiệu quả...]'
+            'Nghiên cứu người dùng (User Persona, User Flow), thiết kế Wireframe và Prototype tương tác trên Figma.',
+            'Lập kế hoạch kiểm thử, quản lý chất lượng phần mềm (QA/QC) và rà soát trải nghiệm người dùng đầu cuối.',
+            'Sản xuất nội dung đa phương tiện, thiết kế đồ họa 2D và ứng dụng AI Text-to-Speech trong biên tập video số.'
         ]
     }
 ]

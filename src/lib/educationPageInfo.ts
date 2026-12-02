@@ -4,7 +4,7 @@ export const EDUCATION_BASIC_INFO : basicInfoItem = {
     linkToImage: '/education_image.svg',
     heading1: "HỌC VẤN",
     heading2: "Quá trình đào tạo & Chuyên môn",
-    description: "Nền tảng học vấn chính quy ngành Công nghệ Đa phương tiện tại Trường Đại học Mở Hà Nội, kết hợp toàn diện giữa tư duy thiết kế sáng tạo, kỹ thuật đồ họa 2D, hậu kỳ video số và kỹ năng phát triển ứng dụng."
+    description: "Nền tảng học vấn chính quy tại Khoa Công nghệ Thông tin (ngành Công nghệ Đa phương tiện) – Trường Đại học Mở Hà Nội, kết hợp giữa lập trình phần mềm (Web, Android, SQLite), tư duy hệ thống và thiết kế UI/UX."
 }
 
 export const EDUCATION_DETAILS_INFO : EducationDetailItems = [
@@ -15,9 +15,9 @@ export const EDUCATION_DETAILS_INFO : EducationDetailItems = [
         logoSrc: "/hou_logo.png",
         logoAlt: "Logo Trường Đại học Mở Hà Nội",
         bullets: [
-            "Chương trình đào tạo chuyên sâu: Thiết kế UI/UX, Thiết kế đồ họa 2D, Kỹ thuật quay dựng & xử lý hậu kỳ video số, Lập trình ứng dụng di động (Android/Java), Hệ cơ sở dữ liệu (SQLite).",
-            "Hoạt động kỹ thuật & truyền thông: Thành viên Ban Kỹ thuật tại CLB SV Vận động hiến máu ĐH Mở Hà Nội & CLB Truyền thông FNEWS — thiết kế toàn bộ ấn phẩm nhận diện sự kiện (Poster, Standee, Backdrop) và sản xuất video recap.",
-            "Dự án & Đồ án học tập tiêu biểu: Thiết kế Prototype hoàn chỉnh ứng dụng thuê xe điện Ecoz (Figma), lập trình game trắc nghiệm Bug Hunter và app Quản lý danh bạ (Android Studio/SQLite), tham gia đồ án hệ thống quản lý nhà trọ SmartTro.",
+            "Nền tảng chuyên môn CNTT & Đa phương tiện: Lập trình ứng dụng di động (Android/Java/Kotlin), Hệ cơ sở dữ liệu (SQLite), Phát triển Web (TypeScript/Next.js), Thiết kế UI/UX và Đồ họa 2D.",
+            "Hoạt động kỹ thuật & truyền thông: Thành viên Ban Kỹ thuật tại CLB SV Vận động hiến máu ĐH Mở Hà Nội & CLB Truyền thông FNEWS — thiết kế ấn phẩm nhận diện sự kiện và sản xuất video recap.",
+            "Dự án & Đồ án tiêu biểu: Hệ thống quản lý nhà trọ HonuHome (SmartTro) bằng Next.js/TypeScript; game Android 2D SpaceShooter (Bound Service/BroadcastReceiver); ứng dụng Contact Manager (SQLite) và Prototype UI/UX Ecoz.",
         ],
     },
 ]

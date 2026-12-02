@@ -48,29 +48,30 @@ export default function ProjectShowcaseCard({
                 className="w-full h-full object-cover"
               />
             ) : (
-              <>
-                {/* Đường chéo chữ X nối 4 góc */}
-                <svg className="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
-                  <line x1="0" y1="0" x2="100%" y2="100%" stroke="rgba(255, 255, 255, 0.25)" strokeWidth="2" strokeDasharray="6 6" />
-                  <line x1="100%" y1="0" x2="0" y2="100%" stroke="rgba(255, 255, 255, 0.25)" strokeWidth="2" strokeDasharray="6 6" />
-                </svg>
-
-                {/* Thẻ thông số kích thước ở trung tâm */}
-                <div className="relative z-10 flex flex-col items-center justify-center p-4 md:p-6 text-center bg-black/60 rounded-xl border border-white/20 shadow-xl max-w-[85%]">
-                  <div className="w-10 h-10 md:w-14 md:h-14 rounded-full bg-white/10 flex items-center justify-center mb-2 md:mb-3 text-white">
-                    <span className="text-xl md:text-2xl font-bold">✕</span>
+              <div className="relative w-full h-full flex flex-col items-center justify-center p-6 md:p-10 text-center bg-gradient-to-br from-[#0f172a] via-[#13223f] to-[#0b1324]">
+                <div
+                  className="absolute inset-0 opacity-20 pointer-events-none"
+                  style={{
+                    backgroundImage:
+                      "radial-gradient(circle at 1px 1px, rgba(138, 203, 211, 0.45) 1px, transparent 0)",
+                    backgroundSize: "24px 24px",
+                  }}
+                />
+                <div className="relative z-10 flex flex-col items-center max-w-xl">
+                  <div className="w-12 h-12 md:w-14 md:h-14 rounded-2xl bg-[#26aec3]/15 border border-[#26aec3]/40 flex items-center justify-center mb-4 text-[#8acbd3] shadow-lg">
+                    <FaCode className="w-6 h-6" />
                   </div>
-                  <h4 className="text-sm md:text-lg font-bold text-white tracking-wide">
+                  <span className="text-[11px] md:text-xs font-semibold uppercase tracking-[0.2em] text-[#8acbd3] mb-2">
                     {t.projects.demoFrame}
-                  </h4>
-                  <p className="mt-1 text-xs md:text-sm font-semibold text-[#8acbd3]">
-                    {t.projects.demoFrameSize}
-                  </p>
-                  <span className="mt-0.5 text-[11px] md:text-xs text-white/70">
-                    {t.projects.demoFrameRatio}
                   </span>
+                  <h4 className="text-base md:text-xl font-bold text-white leading-snug">
+                    {title}
+                  </h4>
+                  <p className="mt-2 text-xs md:text-sm text-white/70">
+                    {codeUrl ? t.projects.demoFrameSize : t.projects.demoFrameRatio}
+                  </p>
                 </div>
-              </>
+              </div>
             )}
           </div>
 
@@ -123,7 +124,7 @@ export default function ProjectShowcaseCard({
                 target="_blank"
                 rel="noopener noreferrer"
                 className="
-                    inline-flex items-center gap-2 rounded-xl ml-5
+                    inline-flex items-center gap-2 rounded-xl
                     border border-[#4d2d48]/50 bg-[#4d2d48]/40 px-4 py-2 
                     text-xs md:text-sm lg:text-base font-semibold text-white 
                     shadow-sm transition hover:bg-[#4d2d48]/20 hover:scale-[1.06]

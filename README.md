@@ -3,12 +3,12 @@
 A modern personal portfolio website to showcase my **Education**, **Projects**, **Experiments**, and **Contact** information.
 
 <p align="center">
-  <a href="YOUR_LIVE_URL"><img alt="Live" src="https://img.shields.io/badge/Live-Demo-22c55e?style=for-the-badge"></a>
-  <a href="YOUR_GITHUB_REPO_URL"><img alt="Repo" src="https://img.shields.io/badge/GitHub-Repository-0f172a?style=for-the-badge&logo=github"></a>
+  <a href="https://ngocnh05.github.io"><img alt="Live" src="https://img.shields.io/badge/Live-Demo-22c55e?style=for-the-badge"></a>
+  <a href="https://github.com/ngocnh05/ngocnh05.github.io"><img alt="Repo" src="https://img.shields.io/badge/GitHub-Repository-0f172a?style=for-the-badge&logo=github"></a>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,vercel,nodejs" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,java,kotlin,sqlite,figma" />
 </p>
 
 ---
@@ -42,9 +42,9 @@ A modern personal portfolio website to showcase my **Education**, **Projects**, 
 
 ### 1) Clone repository
 ```bash
-git clone https://github.com/anhtrinh2905/anhtrinh2905.github.io.git
-cd anhtrinh2905.github.io
-````
+git clone https://github.com/ngocnh05/ngocnh05.github.io.git
+cd ngocnh05.github.io
+```
 
 ### 2) Install dependencies
 

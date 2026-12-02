@@ -1,7 +1,7 @@
 import { ContactGlassCardProps, ContactInputProps, OpenSourceIconProps } from "@/types/contactPageInfo";
 import { FiPhoneCall } from "react-icons/fi";
 import { IoMail } from "react-icons/io5";
-import { SiGithub, SiTelegram, SiZalo, SiFacebook } from "react-icons/si";
+import { SiGithub, SiFacebook } from "react-icons/si";
 
 export const CONTACT_GLASS_CARDS_INFO : ContactGlassCardProps[] = [
     {
@@ -26,19 +26,7 @@ export const OPEN_SOURCE_ICONS_INFO : OpenSourceIconProps[] = [
         iconColor: "#ffffff",
     },
     {
-        href: "#",
-        label: "Telegram",
-        icon: SiTelegram,
-        iconColor: "#229ED9",
-    },
-    {
-        href: "#",
-        label: "Zalo",
-        icon: SiZalo,
-        iconColor: "#0068FF",
-    },
-    {
-        href: "http://facebook.com/nguyen.hong.ngoc.836813",
+        href: "https://www.facebook.com/nguyen.hong.ngoc.836813",
         label: "Facebook",
         icon: SiFacebook,
         iconColor: "#1877F2",

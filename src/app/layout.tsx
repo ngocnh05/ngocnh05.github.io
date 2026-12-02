@@ -11,8 +11,8 @@ const sansFont = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Hong Ngoc's Portfolio",
-  description: "Hong Ngoc's personal portfolio",
+  title: "Nguyễn Thị Hồng Ngọc | Web, Android & AI Portfolio",
+  description: "Portfolio cá nhân của Nguyễn Thị Hồng Ngọc – Sinh viên năm cuối CNTT & Công nghệ Đa phương tiện (HOU), phát triển Web (Next.js/TypeScript), Android (Java/Kotlin/SQLite) và hướng tới AI Engineering.",
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.png",
